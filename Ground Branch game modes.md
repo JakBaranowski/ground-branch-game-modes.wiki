@@ -1,4 +1,3 @@
-# Ground Branch game modes
 
 ## Recommended tools
 
@@ -33,11 +32,11 @@ with community in such an early stage. Go tell them you appreciate this.
 
 ### General tips and tricks
 
-[Docs](/TipsAndTricks.md)
+[Docs](Tips-And-Tricks)
 
 ### Lua scripts
 
-[Docs](/Lua/LuaHome.md)
+[Docs](Lua-scripts)
 
 Directory: 
 [/GroundBranch/Content/GroundBranch/Lua/](https://github.com/JakBaranowski/ground-branch-game-modes/tree/main/GroundBranch/Content/GroundBranch/Lua)
@@ -46,7 +45,7 @@ Lua scripts in this directory define the rules of game modes availble in Ground 
 
 ### Localization tables
 
-[Docs](/Localisation/LocalisationHome.md)
+[Docs](Localization-tables)
 
 Directory: 
 [/GroundBranch/Content/Localization/GroundBranch/](https://github.com/JakBaranowski/ground-branch-game-modes/tree/main/GroundBranch/Content/Localization/GroundBranch)
@@ -57,7 +56,7 @@ the moment. Also, this makes stuff simpler. :P
 
 ### Mission files
 
-[Docs](Localisation/LocalisationHome.md)
+[Docs](Mission-editor)
 
 Directory: [/GroundBranch/Content/GroundBranch/Mission/](https://github.com/JakBaranowski/ground-branch-game-modes/tree/main/GroundBranch/Content/GroundBranch/Mission/)
 

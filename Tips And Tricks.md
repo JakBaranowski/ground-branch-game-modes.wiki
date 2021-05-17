@@ -1,8 +1,4 @@
 
-[Back to home](/Home.md)
-
-# Tips and tricks
-
 ## Start simple
 
 If you're creating a new game mode start with the simplest mission set up that fullfills
