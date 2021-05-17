@@ -1,7 +1,3 @@
-[Back to home](/Home.md)
-
-# Localization tables
-
 Ever wondered why something like this:
 
 ```lua

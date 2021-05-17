@@ -1,6 +1,3 @@
-[Back to home](/Home.md)
-
-# Lua scripts
 
 Please keep in mind that all data presented here was acquired using the good old trial and
 error method and therefore most probably is not accurate. However as long as there is no 

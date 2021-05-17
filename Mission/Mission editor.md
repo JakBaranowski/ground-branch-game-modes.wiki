@@ -1,6 +1,3 @@
-[Back to home](/Home.md)
-
-# Mission editor
 
 ## Shortcuts
 
