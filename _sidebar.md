@@ -4,7 +4,7 @@
     * **[actor](lua-actor)**
     * **[ai](lua-ai)**
     * **[gamemode](lua-gamemode)**
-    * **[actor](lua-gamemode-script)**
+    * **[gamemode script](lua-gamemode-script)**
     * **[gameplaystatics](lua-gameplaystatics)**
     * **[player](lua-player)**
     * **[timer](lua-timer)**
