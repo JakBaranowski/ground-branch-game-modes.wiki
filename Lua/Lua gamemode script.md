@@ -1,50 +1,139 @@
 # gamemode.script
 
-This is the class that defines your game mode. Various methods of this class are called by
-the game you get to edit the code within these methods to create game modes.
+This is where most of the magic happens. This class defines your game mode. 
+Methods of this class are actually "overloading" the base gamemode class. This means
+that the game will call the methods you define here on specified events, e.g.: 
+`PlayerInsertionPointChanged` will be called when a player selects an insertion
+point on the ops board.
 
-## OnRoundStageSet(roundStage)
+## PreInit()
 
-Parameters:
+Method called right after the mission is loaded.
 
-* roundStage [string] possible values:
-    * "WaitingForReady" - Mission just started, or a round just finished, and players
-    spawned in ready room.
-    * "ReadyCountdown" - At least one player is ready to start.
-    Starts the long count down to round start.
-    * "PreRoundWait" - All players clicked ready, or the timer finished. Starts
-    the short count down to round start. Players are already spawned in the game
-    area, but the round has not started yet.
-    * "InProgress" - The round has properly started and is currently in progress.
-    * "PostRoundWait" - The round has finshed, but players are still in play area soon to
-    be moved to ready room.
+## PostInit()
 
-This method works as a callback for changing round stage. In other words code placed
-within this method will be executed whenever a round stage is changed.
+Method called just before player gets control.
 
-## PlayerInsertionPointChanged(playerState, insertionPoint)
+## OnRoundStageSet(RoundStage)
 
 Parameters:
 
-* playerState [PlayerState] Information on player state. Dunno much more.
-* insertionPoint [InsertionPoint] Information on the insertion point selected by the 
-player. Dunno much more.
+* **RoundStage** string named of the set round stage
+    * "WaitingForReady"
+    * "ReadyCountdown"
+    * "PreRoundWait"
+    * "InProgress"
+    * "PostRoundWait"
 
-This method works as a callback for changing player insertion point. In other words code
-placed within this method will be executed whenever a player selects or changes an
-insertion point.
+Triggered when a round stage is set. Round stage can be anything set by the user
+using the gamemode.SetRoundStage(stage) function. Howver there are some predefined
+round stages.
 
-## PlayerReadyStatusChanged(playerState, readyStatus)
+## OnRoundStageTimeElapsed(RoundStage)
 
 Parameters:
 
-* playerState [PlayerState] Information on player state. Dunno much more.
-* readyStatus [string] possible values:
-    * "WaitingToReadyUp" - Mission just started, or a round just finished, and players
-    spawned in ready room.
-    * "DeclaredReady" - Player selected insertion point and therefore declared that they
-    are ready to play.
+* **RoundStage** string Name of the elapsed round stage
+    * "WaitingForReady"
+    * "ReadyCountdown"
+    * "PreRoundWait"
+    * "InProgress"
+    * "PostRoundWait"
 
-This method works as a callback for changing player ready status. In other words code 
-placed within this method will be executed whenever a player changes their ready status 
-(currently more or less equal to selecting insertion point).
+Triggered when a round stage time elapse. Round stage can be anything set by
+the user using the gamemode.SetRoundStage(stage) function. However there are some
+predefined round stages.
+
+## OnCharacterDied(Character, CharacterController, KillerController)
+
+Parameters:
+
+* **Character** [Character] Character that died.
+* **CharacterController** [Controller] Controller of the character that died.
+* **KillerController** [Controller] Controller of the character that killed the character.
+
+Triggered whenever any character dies (player or bot).
+
+## OnGameTriggerBeginOverlap(GameTrigger, Player)
+
+Parameters:
+
+* **GameTrigger** [Actor]
+* **Player** [Player]
+
+Triggered whenever any actor ovelaps a trigger. Note: Extraction points act as 
+triggers as well.
+
+## PlayerInsertionPointChanged(PlayerState, InsertionPoint)
+
+Parameters:
+
+* **PlayerState** [PlayerState]
+* **InsertionPoint** [InsertionPoint]
+
+Method called when a player changes the selected insertion point.
+
+## PlayerReadyStatusChanged(PlayerState, ReadyStatus)
+
+Parameters:
+
+* **PlayerState** [PlayerState]
+* **ReadyStatus** [string] some possible values
+    * "WaitingToReadyUp"
+    * "DeclaredReady"
+
+Method called when a player changes their ready status. If mission provides insertion
+points this is called at more or less the same time as PlayerInsertionPointChanged.
+
+## PlayerCanEnterPlayArea(PlayerState)
+
+Parameters:
+
+* **PlayerState** [PlayerState]
+
+**Returns** boolean PlayerCanEnterPlayArea whether or not should we allow users to enter
+play area.
+
+Called by the game to check if the player should be allowed to enter play area.
+
+## PlayerEnteredPlayArea(PlayerState)
+
+Parameters:
+
+* **PlayerState** [PlayerState]
+
+Called when any player enters the play area.
+
+## PlayerGameModeRequest(PlayerState, Request)
+
+Parameters:
+
+* **PlayerState** [PlayerState]
+* **Request** [string] some possible values
+    * "join"
+
+## GetSpawnInfo(PlayerState)
+
+Parameters:
+
+* **PlayerState** [PlayerState]
+
+**Returns** [Actor] SpawnPoint the spawn point we want the user to spawn in.
+
+Called when a player tries to enter play area in order to get a spawn point for
+the player. Has to return a spawn point in which the user will be spawned.
+
+## LogOut(Exiting)
+
+Parameters:
+
+* **Exiting** any
+
+Triggered whenever a player leaves the game.
+
+## ShouldCheckForTeamKills()
+
+**Returns** [boolean] ShouldCheckForTeamKills should we check for team kills.
+
+Whether or not we should check for team kills at this point.
+

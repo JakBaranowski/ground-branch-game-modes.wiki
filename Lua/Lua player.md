@@ -18,6 +18,20 @@
 
 ## GetInventory (Player)
 
+## GiveItem (Player, Item)
+
+Parameters:
+
+* **Player** [Player] player that you want to give the item to.
+* **Item** [string] path to the class of an item you want to give to the player. 
+
+Note that the item path starts at the 'Game' directory, but as far as I understand
+that is equivalent to the '<GameRootFolder>/GroundBranch/Content' directory. So 
+for example if you want to give the player an MK25 you would use path 
+`'/Game/GroundBranch/Inventory/Sidearm/MK25/BP_MK25.BP_MK25_C'` even though the
+`BP_MK25` files reside in
+`'/Content/GroundBranch/Inventory/Sidearm/MK25/'`
+
 ## HasItemWithTag (Player, Tag)
 
 ## FreezePlayer (Player, Duration)
@@ -27,8 +41,6 @@
 ## SetLives (Player, NewLives)
 
 # Untested
-
-## GiveItem
 
 ## SetReadyStatus
 
