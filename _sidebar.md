@@ -18,5 +18,5 @@
     * **[Mission Editor](mission-editor)**
     * **[Mission AI Class Workaround](mission-ai-class-workaround)**
 * **[Localisation tables](localisation-tables)**
-* **[Tips and tricks](tips-and-tricks)**
+* **[General](general)**
     
