@@ -27,56 +27,6 @@ will be written in bash.
 
 ## Tips and tricks
 
-### Mirroring AI Loadouts
-
-If you are going to work on AI Loadout it can become tedious to have to copy the 
-loadout files from one folder to the other. That's why I automated the tedious part.
-To make it work you'll need:
-
-#### Visual Studio Code - Save and Run extension by wk-j
-
-[Visual Studio Code Save and Run extension by wk-j](https://marketplace.visualstudio.com/items?itemName=wk-j.save-and-run)
-
-#### AI Loadouts Mirroring batch script
-
-I wrote a simple batch script that when placed in the Ground Branch root directory
-will mirror the contents of `GroundBranch\Content\GroundBranch\AI\Loadouts\BadGuys`
-in `GroundBranch\Content\GroundBranch\AI\Loadouts\_BadGuys`. You can find it on 
-my [GitHub gist page](https://gist.github.com/JakBaranowski/6f57c5425be1eaf8829ca12949d14471). Simply download the file and place it in Ground
-Branch root directory.
-
-#### Set up the batch file to run whenever a loadout is saved
-
-In Visual Studio code click on **File > Save Workspace As...** to create a workspace
-file. Then open the workspace file and add a configuration for the Save and Run
-extension to run `MirrorAiLoadout.bat` whenever an AI Loadout file is saved. Feel
-free to coppy my settings:
-
-```json
-{
-	"folders": [
-		{
-			"path": "."
-		}
-	],
-	"settings": {
-		"saveAndRun": {
-			"commands": [
-				{
-					"match": "GroundBranch\\\\Content\\\\GroundBranch\\\\AI\\\\Loadouts\\\\BadGuys\\\\.*.kit",
-					"cmd": "./MirrorAiLoadout.bat",
-					"useShortcut": false,
-					"silent": false
-			  	}
-			]
-		}
-	}
-}
-```
-
-Now all you have to do is set up the batch script to run whenever you save a file
-in the `GroundBranch\Content\GroundBranch\AI\Loadouts\BadGuys` directory.
-
 ### Start simple
 
 If you're creating a new game mode start with the simplest mission set up that fullfills
@@ -111,6 +61,53 @@ tail -f ~/AppData/Local/GroundBranch/Saved/Logs/GroundBranch.log
 
 It may fail if the file does not exist, i.e.: if the game was not started yet. 
 To resolve just launch Ground Branch.
+
+### Mirroring AI Loadouts
+
+If you are going to work on AI Loadout it can become tedious to have to copy the 
+loadout files from one folder to the other. That's why I automated the tedious part.
+To make it work you'll need:
+
+#### Visual Studio Code - Save and Run extension by wk-j
+
+[Visual Studio Code Save and Run extension by wk-j](https://marketplace.visualstudio.com/items?itemName=wk-j.save-and-run)
+
+#### AI Loadouts Mirroring batch script
+
+I wrote a simple batch script that when placed in the Ground Branch root directory
+will mirror the contents of `GroundBranch\Content\GroundBranch\AI\Loadouts\BadGuys`
+in `GroundBranch\Content\GroundBranch\AI\Loadouts\_BadGuys`. You can find it on 
+my [GitHub gist page](https://gist.github.com/JakBaranowski/6f57c5425be1eaf8829ca12949d14471). Simply download the file and place it in Ground
+Branch root directory.
+
+#### Set up the batch file to run whenever a loadout is saved
+
+In Visual Studio code click on **File > Save Workspace As...** to create a workspace
+file. Then open the workspace file and add a configuration for the Save and Run
+extension to run `MirrorAiLoadout.bat` whenever an AI Loadout file is saved. Feel
+free to coppy my settings:
+
+```json
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "saveAndRun": {
+      "commands": [
+        {
+          "match": "GroundBranch\\\\Content\\\\GroundBranch\\\\AI\\\\Loadouts\\\\BadGuys\\\\.*.kit",
+          "cmd": "./MirrorAiLoadout.bat",
+          "useShortcut": false,
+          "silent": false
+        }
+      ]
+    }
+  }
+}
+```
 
 ## Ground Branch Tools
 
