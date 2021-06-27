@@ -31,9 +31,11 @@ with community in such an early stage. Go tell them you appreciate this.
 
 ## Quick bits
 
-### General tips and tricks
+### Game modes
 
-[Docs](Tips-And-Tricks)
+Installation and game mode guides.
+
+[Docs](game-modes)
 
 ### Lua scripts
 
@@ -50,7 +52,7 @@ This directory contains tables with text localizations in a `.csv` format. We'll
 interested with the contents of the `/en/` as far as I know only English is supported at
 the moment. Also, this makes stuff simpler. :P
 
-[Docs](mission-editor)
+[Docs](mission-home)
 
 Directory: 
 [/GroundBranch/Content/Localization/GroundBranch/](https://github.com/JakBaranowski/ground-branch-game-modes/tree/main/GroundBranch/Content/Localization/GroundBranch)
@@ -61,6 +63,10 @@ Mission files contain all enemy, objectives etc. placement on specified maps. Mi
 files will be located in folders named the same as the map they are assigned to. Don't try
 to edit theese with code editors.
 
-[Docs](localization-tables)
+[Docs](localisation-tables)
 
 Directory: [/GroundBranch/Content/GroundBranch/Mission/](https://github.com/JakBaranowski/ground-branch-game-modes/tree/main/GroundBranch/Content/GroundBranch/Mission/)
+
+### General tips and tricks
+
+[Docs](Tips-And-Tricks)

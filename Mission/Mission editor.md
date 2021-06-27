@@ -45,7 +45,8 @@ You can refresh the game mode script at any time when in the editor by using the
 
 **Note:** while this will refresh the game mode script, if your script depend on modules
 (lua scripts in separate files imported using the "require" keyword) you will need to 
-restart the game to "see" changes made in the modules.
+restart the game to "see" changes made in the modules. Also to see changes made in the 
+localisation tables you'll need to restart the game.
 
 ## Restarting the mission
 

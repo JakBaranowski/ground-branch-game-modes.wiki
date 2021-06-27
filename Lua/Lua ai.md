@@ -26,9 +26,10 @@ Parameters:
 
 * **SpawnPoint** [SpawnPoint] a spawn point at which the AI will be spawned.
 * **Tag** [string] this tag will be added to the spawned AI. Keep in mind that the AI
-will spawn without a tag unless you assign on here, regardless of whether the spawn point
-used has tags or not.
-* **FreezeTime** [float] Time in seconds. AI will be frozen until this time runs out.
+  will spawn without a tag unless you assign on here, regardless of whether the 
+  spawn point used has tags or not.
+* **FreezeTime** [float] Time in seconds. AI will be frozen until this time runs
+  out.
 
 This method will spawn a frozen AI at a given **SpawnPoint**. The AI will unfreeze after
 time provided as parameter **FreezeTime** passes.
@@ -48,7 +49,14 @@ can be spawned. I assume that this is a value set up in the game itself, and can
 be defined by the user.
 
 ## GetControllers(Class, Tag, TeamId, SquadId)
-nprams: 0 vararg: true tsource: =[C]
+
+Parameters:
+
+* **Class** [string] a path to the AI controller class. AFAIK there is only one
+  class available `"/Game/GBCore/AI/BP_AIController.BP_AIController_C"`.
+* **Tag** [string] a tag of the AI controllers we want to grab.
+* **TeamId** [int] team ID of the AI controllers we want to get.
+* **SquadId** [int] squad ID of the AI controllers we want to get.
 
 # Untested
 

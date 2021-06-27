@@ -1,5 +1,9 @@
 **[Home](home)**
 
+* **[Game modes](game-modes-home)**
+    * **[Installation and updating](game-mode-installation-and-updating)**
+    * **[Break Out](game-mode-break-out)**
+    * **[Kill Confirmed](game-mode-kill-confirmed)**
 * **[Lua](lua-home)**
     * **[actor](lua-actor)**
     * **[ai](lua-ai)**
@@ -10,7 +14,9 @@
     * **[timer](lua-timer)**
     * **[umath](lua-umath)**
     * **[vector](lua-vector)**
-* **[Mission editor](mission-editor)**
-* **[Localisation tables](localization-tables)**
+* **[Mission](mission-home)**
+    * **[Mission Editor](mission-editor)**
+    * **[Mission AI Class Workaround](mission-ai-class-workaround)**
+* **[Localisation tables](localisation-tables)**
 * **[Tips and tricks](tips-and-tricks)**
     

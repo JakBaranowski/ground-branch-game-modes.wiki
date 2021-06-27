@@ -1,0 +1,27 @@
+## Installation
+
+To install any game mode follow this instructions:
+
+1. Go to [releases page](https://github.com/JakBaranowski/ground-branch-game-modes/releases).
+2. Download the zip files containing the game modes that you want to play.
+3. Unpack the contents of the downloaded game mode zip file to Ground Branch root
+directory (by default: `C:\Program Files (x86)\Steam\steamapps\common\Ground Branch`)
+4. You're ready to play the new game modes. GLHF! :-)
+
+**Note:** If this is NOT the first game mode you are installing you might need to
+overwrite some existing files. Don't worry no original game files will be overwritten.
+
+## Ground Branch root directory
+
+If you are not sure where Ground Branch root directory is on your computer, 
+follow this steps:
+
+1. Open Steam and log in to your account.
+2. Right-click on **Ground Branch** game in your Steam library.
+3. Select **Manage > Browse local files** from the drop down menu.
+4. The folder that just opened is your **Ground Branch root directory**.
+
+## Updating
+
+To update a game mode follow the same steps as in the installation guide and make 
+sure to overwrite all existing files.
