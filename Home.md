@@ -4,13 +4,13 @@
 
 Installation and game mode guides.
 
-[Docs](game-modes)
+[Docs](game-modes-home)
 
 ## General
 
 If you're looking into making your own game modes, for starters take a look here.
 
-[Docs](General)
+[Docs](general)
 
 ## Lua scripts
 
