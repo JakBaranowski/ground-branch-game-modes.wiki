@@ -18,7 +18,7 @@ Method called just before player gets control.
 
 Parameters:
 
-* **RoundStage** string named of the set round stage
+* **RoundStage** [string] named of the set round stage
     * "WaitingForReady"
     * "ReadyCountdown"
     * "PreRoundWait"
@@ -33,7 +33,7 @@ round stages.
 
 Parameters:
 
-* **RoundStage** string Name of the elapsed round stage
+* **RoundStage** [string] Name of the elapsed round stage
     * "WaitingForReady"
     * "ReadyCountdown"
     * "PreRoundWait"

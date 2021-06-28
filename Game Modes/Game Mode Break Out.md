@@ -1,10 +1,19 @@
-Break out game mode tasks you and your team to escape from a dangerous situation.
+Break out game mode tasks you, and your team, to escape from a dangerous situation.
+
+**Type:** Solo, Coop, PvE.
+
+[Download Break Out](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/BreakOut.zip)
 
 ## Objectives
 
 * Exfiltrate via the extraction point.
+* (optional) Keep the entire team alive.
 
 ## Recommended setup
+
+### Players
+
+Break Out can be played solo, or with friends up to 8 players.
 
 ### Loadout
 

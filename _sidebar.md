@@ -4,6 +4,7 @@
     * **[Installation and updating](game-mode-installation-and-updating)**
     * **[Break Out](game-mode-break-out)**
     * **[Kill Confirmed](game-mode-kill-confirmed)**
+* **[General tips and tricks](general)**
 * **[Lua](lua-home)**
     * **[actor](lua-actor)**
     * **[ai](lua-ai)**
@@ -18,5 +19,4 @@
     * **[Mission Editor](mission-editor)**
     * **[Mission AI Class Workaround](mission-ai-class-workaround)**
 * **[Localisation tables](localisation-tables)**
-* **[General](general)**
     
