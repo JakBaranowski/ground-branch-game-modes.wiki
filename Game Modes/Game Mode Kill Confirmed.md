@@ -1,7 +1,11 @@
 In Kill Confirmed you need to locate, neutralize and confirm elimination of all
 HVTs in the area of operation.
 
-Type: Solo, Coop, PvE.
+**Type:** Solo, Coop, PvE.
+
+**Players:** 1-8.
+
+[How to play Kill Confrimed?](game-mode-kill-confirmed)
 
 [Download Kill Confirmed](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/KillConfirmed.zip)
 
@@ -14,16 +18,6 @@ Type: Solo, Coop, PvE.
 **Note:** Due to the fact that the game stops tracking AI character the moment 
 the AI is neutralized the kill is confirmed by walking over the place where the
 AI died, not where it's body is.
-
-## Recommended setup
-
-### Players
-
-Kill Confirmed can be played solo, or with friends up to 8 players.
-
-### Loadout
-
-Kill Confirmed can be played with any loadout.
 
 ## Additional notes
 
