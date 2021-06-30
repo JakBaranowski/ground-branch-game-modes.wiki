@@ -4,8 +4,6 @@ Break out game mode tasks you, and your team, to escape from a dangerous situati
 
 **Players:** 1-8.
 
-[How to play Break Out?](game-mode-break-out)
-
 [Download Break Out](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/BreakOut.zip)
 
 ## Objectives

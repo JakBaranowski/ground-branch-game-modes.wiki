@@ -13,7 +13,7 @@ HVTs in the area of operation.
 
 **Players:** 1-8.
 
-[How to play Kill Confrimed?](game-mode-kill-confirmed)
+[How to play Kill Confirmed?](game-mode-kill-confirmed)
 
 [Download Kill Confirmed](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/KillConfirmed.zip)
 
