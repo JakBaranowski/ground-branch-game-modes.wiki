@@ -17,6 +17,16 @@ HVTs in the area of operation.
 the AI is neutralized the kill is confirmed by walking over the place where the
 AI died, not where it's body is.
 
+## Settings
+
+* **Expected HVTs** - the amount of High Value Targets that will spawn in mission.
+* **Expected resistance** - impacts the amount of enemies that will spawn in mission. 
+The final Opposing Force count takes player count and this setting into account. 
+* **Spawn AI by** - method that will be used for selecting the order of AI spawns:
+    * **Group** - favours big groups of enemies in few places.
+    * **Priority** - favours even distribiution of enemies on the map.
+    * **Random** - spawn points are selected randomly.
+
 ## Additional notes
 
 * All High Value Targets wear Utility Cover head gear, and have the LowVis AI class. 

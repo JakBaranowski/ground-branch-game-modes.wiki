@@ -36,3 +36,12 @@ You should NOT:
 
 However, it is also fun when you're armed to the teeth, so feel free to play the 
 way you like it. ;-)
+
+## Settings
+
+* **Expected resistance** - impacts the amount of enemies that will spawn in mission. 
+The final Opposing Force count takes player count and this setting into account. 
+* **Spawn AI by** - method that will be used for selecting the order of AI spawns:
+    * **Group** - favours big groups of enemies in few places.
+    * **Priority** - favours even distribiution of enemies on the map.
+    * **Random** - spawn points are selected randomly.

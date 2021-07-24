@@ -2,6 +2,15 @@ This section contains the installation guide and descriptions of the game modes.
 
 For a detailed installation guide go to **[Game Mode Installation and Updating](game-mode-installation-and-updating)**.
 
+# Packages availble
+
+All packages listed here can be installed the same way.
+
+* [All](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/All.zip) - contains both Kill Confirmed and Break Out as well as localization files.
+* [Kill Confirmed](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/KillConfirmed.zip) - contains Kill Confirmed game mode and it's localization file.
+* [Break Out](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/BreakOut.zip) - contains Kill Confirmed game mode and it's localization file.
+* [Localization](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/Localization.zip) - contains localization files for both Kill Confirmed and Break Out.
+
 # Game modes
 
 ## Kill Confirmed
