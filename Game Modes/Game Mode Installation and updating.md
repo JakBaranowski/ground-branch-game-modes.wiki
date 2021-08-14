@@ -11,6 +11,11 @@ directory** (by default: `C:\Program Files (x86)\Steam\steamapps\common\Ground B
 **Note:** If this is NOT the first game mode you are installing you might need to
 overwrite some existing files. Don't worry no original game files will be overwritten.
 
+## Updating
+
+To update a game mode follow the same steps as in the installation guide and make 
+sure to overwrite all existing files.
+
 ## Ground Branch root directory
 
 If you are not sure where Ground Branch root directory is on your computer, 
@@ -20,11 +25,6 @@ follow this steps:
 2. Right-click on **Ground Branch** game in your Steam library.
 3. Select **Manage > Browse local files** from the drop down menu.
 4. The folder that just opened is your **Ground Branch root directory**.
-
-## Updating
-
-To update a game mode follow the same steps as in the installation guide and make 
-sure to overwrite all existing files.
 
 ## Availble packages 
 
