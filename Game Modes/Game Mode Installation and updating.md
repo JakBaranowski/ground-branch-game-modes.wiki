@@ -2,7 +2,7 @@
 
 To install any game mode follow these instructions:
 
-1. Go to [releases page](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest).
+1. Go to [releases page](https://github.com/JakBaranowski/ground-branch-game-modes/releases).
 2. Download the zip files containing the game modes that you want to play.
 3. Unpack the contents of the downloaded game mode zip file to **Ground Branch root
 directory** (by default: `C:\Program Files (x86)\Steam\steamapps\common\Ground Branch`)
@@ -25,3 +25,12 @@ follow this steps:
 
 To update a game mode follow the same steps as in the installation guide and make 
 sure to overwrite all existing files.
+
+## Availble packages 
+
+All packages listed here can be installed the same way described below.
+
+* All - contains both Kill Confirmed and Break Out game modes, missions and localization files.
+* Kill Confirmed - contains Kill Confirmed game mode, missions and it's localization file.
+* Break Out - contains Break Out game mode, missions and it's localization file.
+* Localization - contains localization files for both Kill Confirmed and Break Out.

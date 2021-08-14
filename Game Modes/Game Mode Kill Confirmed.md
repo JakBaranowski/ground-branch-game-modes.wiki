@@ -5,8 +5,6 @@ HVTs in the area of operation.
 
 **Players:** 1-8.
 
-[Download Kill Confirmed](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/KillConfirmed.zip)
-
 ## Objectives
 
 * Find and neutralize all HVTs, 
