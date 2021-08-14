@@ -22,8 +22,8 @@
 
 Parameters:
 
-* **Player** [Player] player that you want to give the item to.
-* **Item** [string] path to the class of an item you want to give to the player. 
+* **Player** *Player* player that you want to give the item to.
+* **Item** *string* path to the class of an item you want to give to the player. 
 
 Note that the item path starts at the 'Game' directory, but as far as I understand
 that is equivalent to the '<GameRootFolder>/GroundBranch/Content' directory. So 

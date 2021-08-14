@@ -18,7 +18,7 @@ Method called just before player gets control.
 
 Parameters:
 
-* **RoundStage** [string] named of the set round stage
+* **RoundStage** *string* named of the set round stage
     * "WaitingForReady"
     * "ReadyCountdown"
     * "PreRoundWait"
@@ -33,7 +33,7 @@ round stages.
 
 Parameters:
 
-* **RoundStage** [string] Name of the elapsed round stage
+* **RoundStage** *string* Name of the elapsed round stage
     * "WaitingForReady"
     * "ReadyCountdown"
     * "PreRoundWait"
@@ -48,9 +48,9 @@ predefined round stages.
 
 Parameters:
 
-* **Character** [Character] Character that died.
-* **CharacterController** [Controller] Controller of the character that died.
-* **KillerController** [Controller] Controller of the character that killed the character.
+* **Character** *Character* Character that died.
+* **CharacterController** *Controller* Controller of the character that died.
+* **KillerController** *Controller* Controller of the character that killed the character.
 
 Triggered whenever any character dies (player or bot).
 
@@ -58,8 +58,8 @@ Triggered whenever any character dies (player or bot).
 
 Parameters:
 
-* **GameTrigger** [Actor]
-* **Player** [Player]
+* **GameTrigger** *Actor*
+* **Player** *Player*
 
 Triggered whenever any actor ovelaps a trigger. Note: Extraction points act as 
 triggers as well.
@@ -68,8 +68,8 @@ triggers as well.
 
 Parameters:
 
-* **PlayerState** [PlayerState]
-* **InsertionPoint** [InsertionPoint]
+* **PlayerState** *PlayerState*
+* **InsertionPoint** *InsertionPoint*
 
 Method called when a player changes the selected insertion point.
 
@@ -77,8 +77,8 @@ Method called when a player changes the selected insertion point.
 
 Parameters:
 
-* **PlayerState** [PlayerState]
-* **ReadyStatus** [string] some possible values
+* **PlayerState** *PlayerState*
+* **ReadyStatus** *string* some possible values
     * "WaitingToReadyUp"
     * "DeclaredReady"
 
@@ -89,7 +89,7 @@ points this is called at more or less the same time as PlayerInsertionPointChang
 
 Parameters:
 
-* **PlayerState** [PlayerState]
+* **PlayerState** *PlayerState*
 
 **Returns** boolean PlayerCanEnterPlayArea whether or not should we allow users to enter
 play area.
@@ -100,7 +100,7 @@ Called by the game to check if the player should be allowed to enter play area.
 
 Parameters:
 
-* **PlayerState** [PlayerState]
+* **PlayerState** *PlayerState*
 
 Called when any player enters the play area.
 
@@ -108,17 +108,17 @@ Called when any player enters the play area.
 
 Parameters:
 
-* **PlayerState** [PlayerState]
-* **Request** [string] some possible values
+* **PlayerState** *PlayerState*
+* **Request** *string* some possible values
     * "join"
 
 ## GetSpawnInfo(PlayerState)
 
 Parameters:
 
-* **PlayerState** [PlayerState]
+* **PlayerState** *PlayerState*
 
-**Returns** [Actor] SpawnPoint the spawn point we want the user to spawn in.
+**Returns** *Actor* SpawnPoint the spawn point we want the user to spawn in.
 
 Called when a player tries to enter play area in order to get a spawn point for
 the player. Has to return a spawn point in which the user will be spawned.
@@ -133,7 +133,7 @@ Triggered whenever a player leaves the game.
 
 ## ShouldCheckForTeamKills()
 
-**Returns** [boolean] ShouldCheckForTeamKills should we check for team kills.
+**Returns** *boolean* ShouldCheckForTeamKills should we check for team kills.
 
 Whether or not we should check for team kills at this point.
 

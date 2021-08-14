@@ -54,9 +54,9 @@
 
 Parameters:
 
-* **Team** [int] - Id of the team which will have the attitude set.
-* **OtherTeam** [int] - Id of the team toward which the attitude will be set.
-* **Attitude** [string] - Attitude that is to be set for the Team toward OtherTeam
+* **Team** *int* - Id of the team which will have the attitude set.
+* **OtherTeam** *int* - Id of the team toward which the attitude will be set.
+* **Attitude** *string* - Attitude that is to be set for the Team toward OtherTeam
     * "friendly"
     * "neutral"
     * "hostile"

@@ -4,12 +4,12 @@
 
 Parameters:
 
-* **Duration** [float] Time in seconds. The time over which to spawn the AI. Also the AI
+* **Duration** *float* Time in seconds. The time over which to spawn the AI. Also the AI
 will be frozen until this time runs out.
-* **Amount** [int] the amount of the AI to spawn.
-* **SpawnsTable** [table{SpawnPoint}] the table with all the spawn points to spawn the
+* **Amount** *int* the amount of the AI to spawn.
+* **SpawnsTable** *table{SpawnPoint}* the table with all the spawn points to spawn the
 AI in. Will go from the first to last entry, and will stop after reaching the **Amount**.
-* **Tag** [string] this tag will be added to the spawned AI. Keep in mind that the AI
+* **Tag** *string* this tag will be added to the spawned AI. Keep in mind that the AI
 will spawn without a tag unless you assign on here, regardless of whether the spawn point
 used has tags assigned or not.
 
@@ -24,11 +24,11 @@ aborted, and the new one will start.
 
 Parameters: 
 
-* **SpawnPoint** [SpawnPoint] a spawn point at which the AI will be spawned.
-* **Tag** [string] this tag will be added to the spawned AI. Keep in mind that the AI
+* **SpawnPoint** *SpawnPoint* a spawn point at which the AI will be spawned.
+* **Tag** *string* this tag will be added to the spawned AI. Keep in mind that the AI
   will spawn without a tag unless you assign on here, regardless of whether the 
   spawn point used has tags or not.
-* **FreezeTime** [float] Time in seconds. AI will be frozen until this time runs
+* **FreezeTime** *float* Time in seconds. AI will be frozen until this time runs
   out.
 
 This method will spawn a frozen AI at a given **SpawnPoint**. The AI will unfreeze after
@@ -38,7 +38,7 @@ time provided as parameter **FreezeTime** passes.
 
 Parameters:
 
-* **Tag** [string] used to determine which AI instances to clean up.
+* **Tag** *string* used to determine which AI instances to clean up.
 
 This method will clean up all AI instances with a given **Tag**.
 
@@ -52,16 +52,33 @@ be defined by the user.
 
 Parameters:
 
-* **Class** [string] a path to the AI controller class. AFAIK there is only one
+* **Class** *string* a path to the AI controller class. AFAIK there is only one
   class available `"/Game/GBCore/AI/BP_AIController.BP_AIController_C"`.
-* **Tag** [string] a tag of the AI controllers we want to grab.
-* **TeamId** [int] team ID of the AI controllers we want to get.
-* **SquadId** [int] squad ID of the AI controllers we want to get.
+* **Tag** *string* a tag of the AI controllers we want to grab.
+* **TeamId** *int* team ID of the AI controllers we want to get.
+* **SquadId** *int* squad ID of the AI controllers we want to get.
 
-# Untested
+## ProjectPointToNavigation(Point, Extent)
 
-## ProjectPointToNavigation
+Parameters:
 
-## GetRandomReachablePointInRadius
+* **Point** *table vector{x,y,z}* point to project to navigation.
+* **Extent** *table vector{x,y,z}* extent within which to search for the projected point.
 
-## CheckLocationReachable
+Projects the given point to navigation mesh. The projected point will be within the
+given extent. Will return *nil* if there is no point on navigation mesh within extent
+from given point.
+
+## GetRandomReachablePointInRadius(Origin, Radius)
+
+Parameters:
+
+* **Origin** *table vector{x,y,z}* point to project to navigation.
+* **Radius** *number* radius within which to search for the random point.
+
+Returns a random point on navigation mesh within radius of the origin point. Will
+return *nil* if there are no points on navigation mesh within radius from origin. 
+
+## Untested
+
+### CheckLocationReachable
