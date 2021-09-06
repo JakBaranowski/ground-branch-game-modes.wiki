@@ -27,7 +27,7 @@ If you are not sure where Ground Branch root directory is on your computer, foll
 
 ## Available packages 
 
-All packages listed here can be installed the same way described below.
+All packages listed here can be installed the same way described above.
 
 * All - contains both Kill Confirmed and Break Out game modes, missions and localization files.
 * Kill Confirmed - contains Kill Confirmed game mode, missions and it's localization file.
