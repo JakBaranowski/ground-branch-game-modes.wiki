@@ -4,6 +4,13 @@ Break out game mode tasks you, and your team, to escape from a dangerous situati
 
 **Players:** 1-8.
 
+## Downloads
+
+* [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/BreakOut.zip) offers the least buggy version of Break Out.
+* [Latest release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/download/v0.3-beta.22/BreakOut.zip) offers the latest version of Break Out.
+
+**[Game Mode Installation and Updating](game-mode-installation-and-updating)**
+
 ## Objectives
 
 ### Primary

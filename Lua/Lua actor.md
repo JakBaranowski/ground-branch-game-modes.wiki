@@ -27,7 +27,3 @@
 ## GetTag (Actor, Index)
 
 ## GetTags (Actor)
-
-## __tostring 
-
-Allows you to print actor object.

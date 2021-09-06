@@ -2,12 +2,16 @@ This section contains the installation guide and descriptions of the game modes.
 
 For a detailed installation guide go to **[Game Mode Installation and Updating](game-mode-installation-and-updating)**.
 
+## Releases
+
+* [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest) offers the least buggy version of game modes.
+* [Latest release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/tag/v0.3-beta.22) offers the latest version of game modes.
+
 ## Game modes
 
 ### Kill Confirmed
 
-In Kill Confirmed you need to locate, neutralize and confirm elimination of all
-HVTs in the area of operation.
+In Kill Confirmed you need to locate, neutralize and confirm elimination of all HVTs in the area of operation.
 
 **Type:** Solo, Coop, PvE.
 
@@ -17,7 +21,7 @@ HVTs in the area of operation.
 
 ### Break Out
 
-Break out game mode tasks your team to escape from a dangerous situation.
+Break Out tasks you and your team with escaping from a dangerous situation, where odds are not in your favour.
 
 **Type:** Solo, Coop, PvE.
 
