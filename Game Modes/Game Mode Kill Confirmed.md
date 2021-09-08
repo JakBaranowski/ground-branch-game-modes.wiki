@@ -8,7 +8,7 @@ HVTs in the area of operation.
 ## Downloads
 
 * [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/KillConfirmed.zip) offers the least buggy version of Kill Confirmed.
-* [Latest release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/download/v0.3-beta.22/KillConfirmed.zip) offers the latest version of Kill Confirmed.
+* [Latest release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/download/v0.3-beta.23/KillConfirmed.zip) offers the latest version of Kill Confirmed.
 
 **[Game Mode Installation and Updating](game-mode-installation-and-updating)**
 

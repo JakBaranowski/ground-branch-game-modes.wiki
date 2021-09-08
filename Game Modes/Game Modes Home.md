@@ -5,7 +5,7 @@ For a detailed installation guide go to **[Game Mode Installation and Updating](
 ## Releases
 
 * [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest) offers the least buggy version of game modes.
-* [Latest release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/tag/v0.3-beta.22) offers the latest version of game modes.
+* [Latest release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/tag/v0.3-beta.23) offers the latest version of game modes.
 
 ## Game modes
 
