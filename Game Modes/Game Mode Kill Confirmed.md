@@ -8,7 +8,6 @@ HVTs in the area of operation.
 ## Downloads
 
 * [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/KillConfirmed.zip) offers the least buggy version of Kill Confirmed.
-* [Latest release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/download/v0.3-beta.23/KillConfirmed.zip) offers the latest version of Kill Confirmed.
 
 **[Game Mode Installation and Updating](game-mode-installation-and-updating)**
 
@@ -27,10 +26,29 @@ AI died, not where it's body is.
 * **Expected HVTs** - the amount of High Value Targets that will spawn in mission.
 * **Expected resistance** - impacts the amount of enemies that will spawn in mission. 
 The final Opposing Force count takes player count and this setting into account. 
-* **Spawn AI by** - method that will be used for selecting the order of AI spawns:
-    * **Group** - favours big groups of enemies in few places.
-    * **Priority** - favours even distribiution of enemies on the map.
-    * **Random** - spawn points are selected randomly.
+* **Respawn Cost** - the score value that is required for a respawn. Setting this value
+to 0 will basically allow for infinite respawns from the get-go, while setting it to
+10000 will make it almost impossible to get at least one respawn.
+* **Display Objective Messages** - whether objective messages should be displayed.
+* **Display Objective Prompts** - whether objective world prompts should be displayed.
+* **Display Score Messages** - whether score messages should be displayed.
+* **Display Score Milestone Messages** - whether score milestone messages should be displayed.
+
+## How to respawn
+
+There are two ways to respawn:
+
+1. If your team achieved or surpassed the score neccessary for a respawn before you
+died, then you can respawn using the 'Respawn' option from the 'Out of Action' death
+screen.
+2. Otherwise, or if you missclicked, you can respawn from the Ready Room as long as
+the round is In Progress. To do so, walk up to the Laptop placed on the desk next to
+the operation board and use it.
+
+If somehow you ended up in the Spectating mode, press F4 to go to the Ready Room.
+
+Note: For the time being if you respawn from the Ready Room you will not be shown
+on the after action report.
 
 ## Additional notes
 
