@@ -52,7 +52,7 @@ on the after action report.
 
 ## Additional notes
 
-* All High Value Targets wear Utility Cover head gear, and have the LowVis AI class. 
+* All High Value Targets don't wear face masks or headgear. 
 * High Value Target last known locations are marked on the map.
 * Once an HVT is neutralized, but not yet confirmed eliminated, a world prompt will
 be displayed to guide the players to where they need to go to confirm the kill.

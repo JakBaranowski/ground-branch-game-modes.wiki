@@ -79,6 +79,22 @@ Parameters:
 Returns a random point on navigation mesh within radius of the origin point. Will
 return *nil* if there are no points on navigation mesh within radius from origin. 
 
-## Untested
+## CheckLocationReachable
 
-### CheckLocationReachable
+## KillAI (Actor<Ai>)
+
+New in 1032
+
+## GetGuardPointName (Actor<GuardPoint>)
+
+New in 1032
+
+Actor has to be GuardPoint type
+
+## CreateWithTransform (Actor<SpawnPoint>, Transform, Tag, FreezeTime)
+
+New in 1032
+
+## GetSpawnPointInfo (Actor<SpawnPoint>)
+
+New in 1032

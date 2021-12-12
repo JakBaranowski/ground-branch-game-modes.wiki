@@ -3,6 +3,7 @@
 * **[Game modes](game-modes-home)**
     * **[Installation and updating](game-mode-installation-and-updating)**
     * **[Break Out](game-mode-break-out)**
+    * **[Break Through](game-mode-break-through)**
     * **[Kill Confirmed](game-mode-kill-confirmed)**
 * **[General tips and tricks](general)**
 * **[Lua](lua-home)**

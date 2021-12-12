@@ -51,3 +51,28 @@ for example if you want to give the player an MK25 you would use path
 ## RemoveIgnoreUseInputReason
 
 ## ClearAllIgnoreUseInputReasons
+
+## GetName
+
+New in 1032
+
+## ShowHint
+
+New in 1032
+
+## SetAlertLevel
+
+New in 1032
+
+## GetPlayerStat
+
+New in 1032
+
+## ResetPlayerScores
+
+New in 1032
+
+## AwardPlayerScore
+
+New in 1032
+

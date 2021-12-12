@@ -27,3 +27,11 @@
 ## GetTag (Actor, Index)
 
 ## GetTags (Actor)
+
+## GetRotation (Actor)
+
+New in 1032
+
+## GetName (Actor)
+
+New in 1032
