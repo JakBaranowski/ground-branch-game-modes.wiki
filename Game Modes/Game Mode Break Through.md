@@ -6,7 +6,7 @@ Break Through tasks you with traversing through a hostile terrain.
 
 ## Downloads
 
-* [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/BreakThrough.zip) offers the least buggy version of Break Out.
+* [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/BreakThrough.zip) offers the least buggy version of Break Through.
 
 **[Game Mode Installation and Updating](game-mode-installation-and-updating)**
 
