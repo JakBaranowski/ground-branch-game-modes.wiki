@@ -1,6 +1,6 @@
 Break Through tasks you with traversing through a hostile terrain.
 
-**Type:** Solo, Coop, PvE.
+**Type:** Solo, Coop, PvE.\
 **Players:** 1-8.
 
 ## Objectives
