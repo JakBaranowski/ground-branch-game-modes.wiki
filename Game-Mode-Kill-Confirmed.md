@@ -1,7 +1,7 @@
 In Kill Confirmed you need to locate, neutralize and confirm elimination of all
 HVTs (High Value Targets) in the area of operation.
 
-**Type:** Solo, Coop, PvE.
+**Type:** Solo, Coop, PvE.\
 **Players:** 1-8.
 
 ## Objectives
