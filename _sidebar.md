@@ -5,6 +5,7 @@
     * **[Break Out](game-mode-break-out)**
     * **[Break Through](game-mode-break-through)**
     * **[Kill Confirmed](game-mode-kill-confirmed)**
+    * **[Kill Confirmed (Semi-Permissive)](game-mode-kill-confirmed-sp)**
 * **[General tips and tricks](general)**
 * **[Lua](lua-home)**
     * **[actor](lua-actor)**
