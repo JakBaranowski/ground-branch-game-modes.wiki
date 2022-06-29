@@ -1,14 +1,7 @@
 Break Through tasks you with traversing through a hostile terrain.
 
 **Type:** Solo, Coop, PvE.
-
 **Players:** 1-8.
-
-## Downloads
-
-* [Stable release](https://github.com/JakBaranowski/ground-branch-game-modes/releases/latest/download/BreakThrough.zip) offers the least buggy version of Break Through.
-
-**[Game Mode Installation and Updating](game-mode-installation-and-updating)**
 
 ## Objectives
 
@@ -36,10 +29,10 @@ to 0 will basically allow for infinite respawns from the get-go, while setting i
 
 There are two ways to respawn:
 
-1. If your team achieved or surpassed the score neccessary for a respawn before you
+1. If your team achieved or surpassed the score necessary for a respawn before you
 died, then you can respawn using the 'Respawn' option from the 'Out of Action' death
 screen.
-2. Otherwise, or if you missclicked, you can respawn from the Ready Room as long as
+2. Otherwise, or if you miss-clicked, you can respawn from the Ready Room as long as
 the round is In Progress. To do so, walk up to the Laptop placed on the desk next to
 the operation board and use it.
 
